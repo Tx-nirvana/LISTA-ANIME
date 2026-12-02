@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:15:42.519782+00:00",
+  "updated_at": "2026-12-02T02:42:21.053307+00:00",
   "items": [
     {
       "source": "NovelFull.net",
@@ -207,7 +207,7 @@
       "title": "13 Mink Street",
       "alternative": "",
       "author": "Innocent Little Dragon (纯洁滴小龙)",
-      "chapters": 459,
+      "chapters": 460,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/13ms.webp?v=e20f5af26464cf93d82bb4bac69c5dc184e7b440",
@@ -1202,7 +1202,7 @@
       "title": "Abyssal Night",
       "alternative": "",
       "author": "Chen Dong (辰东)",
-      "chapters": 93,
+      "chapters": 94,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/an.webp?v=78a51892668b343146ecedccaf5388117aa64acd",
@@ -4087,7 +4087,7 @@
       "title": "Beyond the Zenith",
       "alternative": "",
       "author": "Human Arsenal (人间武库)",
-      "chapters": 224,
+      "chapters": 226,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/bz.webp?v=452c35caf08768f7cf1a76c376074909a5506e5e",
@@ -5114,7 +5114,7 @@
       "title": "Chosen: Beyond Fate",
       "alternative": "",
       "author": "Windmoon (风月)",
-      "chapters": 460,
+      "chapters": 462,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/cbf.webp?v=20f808d91374d469ba84ace01d1d7b206ae687c6",
@@ -5664,7 +5664,7 @@
       "title": "Crossing the Timeline: Is It Reasonable for Me, the God of Wealth, To Be Short on Money?",
       "alternative": "",
       "author": "",
-      "chapters": 644,
+      "chapters": 645,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/crossing-the-timeline-is-it-reasonable-for-me-the-god-of-wealth-to-be-short-on-money-b096acf3b6f00f73cae559c678ebfe6e.jpg",
@@ -6314,7 +6314,7 @@
       "title": "Day of Ascension",
       "alternative": "",
       "author": "Pig Nerd (宅猪)",
-      "chapters": 277,
+      "chapters": 278,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/da.webp?v=22b2b8e05665b41a223bb167180206606d1cf860",
@@ -6714,7 +6714,7 @@
       "title": "Destiny in Cinders",
       "alternative": "",
       "author": "Shrouded God of Gloomy Skies (阴天神隐)",
-      "chapters": 518,
+      "chapters": 520,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/dic.webp?v=afe52f139386bb44a8b63cc154d6f2c33c9b8d6a",
@@ -7369,7 +7369,7 @@
       "title": "Douluo Continent: Qian Renxue Saw Her Future and Changed Everything",
       "alternative": "",
       "author": "",
-      "chapters": 103,
+      "chapters": 121,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-continent-qian-renxue-saw-her-future-and-changed-everything-87829cc036d195ee08c1b6ff70105eb3.jpg",
@@ -7387,7 +7387,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:43.007869+00:00"
+        "at": "2026-12-02T02:42:10.227345+00:00"
       }
     },
     {
@@ -7487,6 +7487,58 @@
     },
     {
       "source": "",
+      "title": "Douluo Dalu: Starting with Yuji Itadori’s Template",
+      "alternative": "",
+      "author": "",
+      "chapters": 152,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-starting-with-yuji-itadoris-template-1a644fb04ff027d7ab6aa14875ce057e.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/douluo-dalu-starting-with-yuji-itadoris-template.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/douluo-dalu-starting-with-yuji-itadoris-template.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-02T02:41:56.625716+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Douluo Dalu: Stealing Tang San’s Destiny",
+      "alternative": "",
+      "author": "",
+      "chapters": 1240,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-stealing-tang-sans-destiny-794fb2cf307e83f90c9c036c3dfc9732.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/douluo-dalu-stealing-tang-sans-destiny.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/douluo-dalu-stealing-tang-sans-destiny.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-02T02:41:57.875029+00:00"
+      }
+    },
+    {
+      "source": "",
       "title": "Douluo: AI Dragon Emperor",
       "alternative": "",
       "author": "",
@@ -7516,7 +7568,7 @@
       "title": "Douluo: Huo Yuhao’s Quantum Dimensional Reduction Strategy",
       "alternative": "",
       "author": "",
-      "chapters": 94,
+      "chapters": 121,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-huo-yuhaos-quantum-dimensional-reduction-strategy-a7291125138c07c3cd9d8459b943b85d.jpg",
@@ -7586,7 +7638,33 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:44.592360+00:00"
+        "at": "2026-12-02T02:42:11.472423+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Douluo: My Martial Soul Is Zombieman",
+      "alternative": "",
+      "author": "",
+      "chapters": 21,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/douluo-my-martial-soul-is-zombieman-71bac2507dff54cec627d9d188bd21d3.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/douluo-my-martial-soul-is-zombieman.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/douluo-my-martial-soul-is-zombieman.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-02T02:41:59.220284+00:00"
       }
     },
     {
@@ -7613,6 +7691,32 @@
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-27T08:45:12.331593+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Douluo: The Invincible Escort, Zhu Zhuqing, the Escort",
+      "alternative": "",
+      "author": "",
+      "chapters": 11,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/douluo-the-invincible-escort-zhu-zhuqing-the-escort-2c91c7f3476e2d9e8c164fd9ed94f2f3.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/douluo-the-invincible-escort-zhu-zhuqing-the-escort.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/douluo-the-invincible-escort-zhu-zhuqing-the-escort.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-02T02:42:00.445839+00:00"
       }
     },
     {
@@ -7646,7 +7750,7 @@
       "title": "Dragon Canon",
       "alternative": "",
       "author": "Misty Rain of Jiangnan (烟雨江南)",
-      "chapters": 532,
+      "chapters": 534,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/dc.webp?v=dbf623ea5ca438513798d88a6229aa954532b365",
@@ -8551,7 +8655,7 @@
       "title": "Endless Winter: My Camp Upgrades Infinitely",
       "alternative": "",
       "author": "",
-      "chapters": 3,
+      "chapters": 2,
       "status": "",
       "genres": [
         "Action",
@@ -13658,7 +13762,7 @@
       "title": "I am a Late Bloomer in the Immortal World",
       "alternative": "",
       "author": "",
-      "chapters": 451,
+      "chapters": 466,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/i-am-a-late-bloomer-in-the-immortal-world-f49b93d5555fb5d77a3a47a80680acbe.jpg",
@@ -14280,7 +14384,7 @@
       "title": "I Became the Rich Second-Generation Villain",
       "alternative": "",
       "author": "",
-      "chapters": 548,
+      "chapters": 552,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/i-became-the-rich-second-generation-villain-fb30d248d9dc3d45a411be484278da4e.jpg",
@@ -15124,7 +15228,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:59.271899+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:02.654750+00:00"
+        "at": "2026-12-02T02:42:01.663740+00:00"
       }
     },
     {
@@ -15159,7 +15263,7 @@
       "metadataCheckedAt": "2026-11-30T08:33:00.709778+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:03.875539+00:00"
+        "at": "2026-12-02T02:42:02.878634+00:00"
       }
     },
     {
@@ -15185,7 +15289,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:05.095593+00:00"
+        "at": "2026-12-02T02:42:04.070329+00:00"
       }
     },
     {
@@ -15221,7 +15325,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:06.362602+00:00"
+        "at": "2026-12-02T02:42:05.337370+00:00"
       }
     },
     {
@@ -15247,7 +15351,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:07.579983+00:00"
+        "at": "2026-12-02T02:42:06.550485+00:00"
       }
     },
     {
@@ -15278,7 +15382,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:35.356291+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:08.889631+00:00"
+        "at": "2026-12-02T02:42:07.812771+00:00"
       }
     },
     {
@@ -15309,7 +15413,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:36.713706+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-27T22:24:10.096570+00:00"
+        "at": "2026-12-02T02:42:09.044282+00:00"
       }
     },
     {
@@ -15361,7 +15465,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:38.765826+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:45.912309+00:00"
+        "at": "2026-12-02T02:42:12.703233+00:00"
       }
     },
     {
@@ -15391,7 +15495,7 @@
       "metadataCheckedAt": "2026-11-28T20:13:05.721849+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:47.106419+00:00"
+        "at": "2026-12-02T02:42:13.895165+00:00"
       }
     },
     {
@@ -15422,7 +15526,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:40.230650+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:48.241030+00:00"
+        "at": "2026-12-02T02:42:15.057606+00:00"
       }
     },
     {
@@ -15448,7 +15552,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:49.375324+00:00"
+        "at": "2026-12-02T02:42:16.232027+00:00"
       }
     },
     {
@@ -15474,7 +15578,7 @@
       "metadataCheckedAt": "2026-11-30T08:32:41.522254+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:50.707645+00:00"
+        "at": "2026-12-02T02:42:17.458907+00:00"
       }
     },
     {
@@ -15500,7 +15604,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:51.854035+00:00"
+        "at": "2026-12-02T02:42:18.642480+00:00"
       }
     },
     {
@@ -15568,7 +15672,7 @@
       "metadataCheckedAt": "2026-10-21T21:53:02.293243+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-10-28T05:55:53.061779+00:00"
+        "at": "2026-12-02T02:42:19.868372+00:00"
       }
     },
     {
@@ -15834,7 +15938,7 @@
       "title": "I Swear I'm Not a Demon Masquerading as a Human",
       "alternative": "",
       "author": "Pitiful Xixi (可怜的夕夕)",
-      "chapters": 306,
+      "chapters": 308,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/snd.webp?v=ff73b4e8c946650f3e170f9c820c3cea35e2cded",
@@ -16595,7 +16699,7 @@
       "chapters": 3956,
       "status": "",
       "genres": [],
-      "cover": "https://novelfull.net/uploads/thumbs/immortal-exterminating-divine-venerable-b6566f8d4498ae6d3a75c6a251c0780e.jpg",
+      "cover": "https://novelfull.net/uploads/thumbs/immortal-exterminating-divine-venerable-8383c7a1cc6a3664eda5c123ef54b855.jpg",
       "synopsis": "",
       "year": "",
       "rating": null,
@@ -18828,7 +18932,7 @@
     {
       "title": "Library of Heaven’s Path",
       "author": "Heng Sao Tian Ya, 横扫天涯",
-      "chapters": 477,
+      "chapters": 480,
       "status": "Completed",
       "genres": [
         "Comedy",
@@ -20654,7 +20758,7 @@
     {
       "title": "Martial Peak",
       "author": "Momo, 莫默",
-      "chapters": 2375,
+      "chapters": 2389,
       "status": "Ongoing",
       "genres": [
         "Action",
@@ -20930,7 +21034,7 @@
       "title": "Master of Fangcun",
       "alternative": "",
       "author": "",
-      "chapters": 278,
+      "chapters": 666,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/master-of-fangcun-7a63b4980d86a0f197405ba74e6718f7.jpg",
@@ -21182,7 +21286,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-11-28T07:58:06.721937+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:25.745415+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-10-31T05:52:47.369724+00:00"
@@ -21380,7 +21484,7 @@
       "title": "Miss Fairy, Please Hear Me Out",
       "alternative": "",
       "author": "Sky Spanner (弥天大厦)",
-      "chapters": 376,
+      "chapters": 378,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/mfp.webp?v=40818293d9e5720d991f6ab479e744cf98d01f54",
@@ -22863,7 +22967,7 @@
       "title": "My Father in Law is Lu Bu",
       "alternative": "",
       "author": "大哥有枪",
-      "chapters": 761,
+      "chapters": 762,
       "status": "Ongoing",
       "genres": [
         "Action",
@@ -23627,7 +23731,7 @@
       "title": "My Superpower Is Piloting Magical Girl Corpses?",
       "alternative": "",
       "author": "",
-      "chapters": 370,
+      "chapters": 226,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/my-superpower-is-piloting-magical-girl-corpses-9f754895d38e162b84e970c2793dc536.jpg",
@@ -24186,7 +24290,7 @@
       "chapters": 2633,
       "status": "",
       "genres": [],
-      "cover": "https://novelfull.net/uploads/thumbs/mythical-version-of-three-kingdom-a0d125005930b2678b35e5bc83739996.jpg",
+      "cover": "https://novelfull.net/uploads/thumbs/mythical-version-of-three-kingdom-2fe7a2e7e73e14e5d57f015a76b11594.jpg",
       "synopsis": "",
       "year": "",
       "rating": null,
@@ -24458,7 +24562,7 @@
       "title": "New Ability Every Ten Days: Becoming a Vampire Made Me Too OP",
       "alternative": "",
       "author": "Three Lifetimes of Dao",
-      "chapters": 332,
+      "chapters": 334,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/naetd.webp?v=e440d24e791bff4ea9576aed3e6d53cf8845f0e5",
@@ -25133,7 +25237,7 @@
       "title": "On the Path to the Great Dao",
       "alternative": "",
       "author": "",
-      "chapters": 232,
+      "chapters": 238,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/on-the-path-to-the-great-dao-8f97fe6402848851be5f7764b55a88e9.jpg",
@@ -27133,7 +27237,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:25.334234+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:00.755733+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-03T23:33:51.292437+00:00"
@@ -27164,7 +27268,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:26.642296+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:02.186921+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-03T23:33:52.557651+00:00"
@@ -27175,7 +27279,7 @@
       "title": "Protect Our Clan Leader",
       "alternative": "",
       "author": "",
-      "chapters": 3,
+      "chapters": 2,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/protect-our-clan-leader-2cd17d229f-4492ab3b036abfa54949d4df1c2e8e12.jpg",
@@ -27216,7 +27320,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:29.498810+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:03.815563+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-03T23:33:55.147905+00:00"
@@ -27398,7 +27502,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-11-27T21:26:33.134763+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:06.960582+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-03T23:34:02.959990+00:00"
@@ -27430,7 +27534,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:31.361951+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:05.402687+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:13.176168+00:00"
@@ -27461,7 +27565,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:36.386783+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:08.495710+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:14.379282+00:00"
@@ -27751,7 +27855,7 @@
       "title": "Realm Walker",
       "alternative": "",
       "author": "Paperboy Young Master (卖报小郎君)",
-      "chapters": 327,
+      "chapters": 328,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/rw.webp?v=4186b7e66bb56d5422ea69b483670e8a4f9bf398",
@@ -27861,7 +27965,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:37.581520+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:09.884284+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:31.626977+00:00"
@@ -27892,7 +27996,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:39.397660+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:11.499306+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:32.786712+00:00"
@@ -27918,7 +28022,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:41.573030+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:13.305971+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:33.945856+00:00"
@@ -27944,7 +28048,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:43.716437+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:15.267814+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:35.103963+00:00"
@@ -27975,7 +28079,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:45.084439+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:16.657360+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T06:33:36.268093+00:00"
@@ -28006,7 +28110,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:46.490959+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:17.988263+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:02.386015+00:00"
@@ -28063,7 +28167,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:47.928684+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:19.492127+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:04.845293+00:00"
@@ -28089,7 +28193,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:50.768156+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:21.143344+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:06.022655+00:00"
@@ -28317,7 +28421,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-11-27T21:26:52.276569+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:22.553744+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:15.768819+00:00"
@@ -28426,7 +28530,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:53.907892+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:24.169758+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:19.218798+00:00"
@@ -28452,7 +28556,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:55.485853+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:25.762552+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:20.381684+00:00"
@@ -28479,7 +28583,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:57.369575+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:27.367147+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-04T19:55:21.547154+00:00"
@@ -28590,7 +28694,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:26:58.673655+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:28.620688+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:56:53.546380+00:00"
@@ -28616,7 +28720,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:00.415449+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:30.044591+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:56:54.727426+00:00"
@@ -28696,7 +28800,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:01.850186+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:31.384165+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:56:58.338128+00:00"
@@ -28722,7 +28826,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:03.642529+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:32.917160+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:56:59.474922+00:00"
@@ -28748,7 +28852,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:05.078522+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:34.332628+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:00.604431+00:00"
@@ -28774,7 +28878,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:07.566069+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:36.007502+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:01.755722+00:00"
@@ -28831,7 +28935,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:09.237802+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:37.429527+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:04.068865+00:00"
@@ -28857,7 +28961,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:10.753759+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:38.780108+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:05.190911+00:00"
@@ -29010,7 +29114,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:12.480263+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:40.249892+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:11.131557+00:00"
@@ -29048,7 +29152,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-11-27T21:27:13.876960+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:41.559150+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T06:57:12.261220+00:00"
@@ -29335,7 +29439,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:15.303222+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:42.981993+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:14.585377+00:00"
@@ -29361,7 +29465,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:17.210208+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:44.668630+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:15.851843+00:00"
@@ -29482,7 +29586,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:18.476649+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:45.928040+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:20.722823+00:00"
@@ -29513,7 +29617,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:19.705391+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:47.162310+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:21.914480+00:00"
@@ -29652,7 +29756,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:21.135164+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:48.365293+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:26.790215+00:00"
@@ -29683,7 +29787,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:22.340513+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:49.824990+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-05T20:07:27.989182+00:00"
@@ -29791,7 +29895,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:24.201401+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:51.488899+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T06:56:59.033274+00:00"
@@ -29917,7 +30021,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-27T21:27:26.283523+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:53.063368+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T06:57:02.680957+00:00"
@@ -30005,7 +30109,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:34.567978+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:54.421255+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T06:57:06.208812+00:00"
@@ -30062,7 +30166,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:35.990819+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:55.755979+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T06:57:08.574628+00:00"
@@ -30388,7 +30492,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:37.565521+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:57.389104+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:22.796099+00:00"
@@ -30499,7 +30603,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:38.724140+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:58.616559+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:27.676912+00:00"
@@ -30530,7 +30634,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:39.917141+00:00",
+      "metadataCheckedAt": "2026-12-02T02:40:59.930746+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:28.822115+00:00"
@@ -30604,7 +30708,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:41.047057+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:01.289147+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:31.177968+00:00"
@@ -30733,7 +30837,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:42.730651+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:02.887787+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:35.959699+00:00"
@@ -30759,7 +30863,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:43.960231+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:04.340337+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:37.113138+00:00"
@@ -30785,7 +30889,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:46.232263+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:06.123837+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:38.270678+00:00"
@@ -30811,7 +30915,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:47.714735+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:07.673806+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:39.457835+00:00"
@@ -30870,7 +30974,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:49.201052+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:09.365948+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:41.902159+00:00"
@@ -30979,7 +31083,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:50.342246+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:10.647416+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-06T19:34:45.439454+00:00"
@@ -31048,7 +31152,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:52.892287+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:12.487105+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:30.967639+00:00"
@@ -31105,7 +31209,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:54.131993+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:13.896268+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:33.373245+00:00"
@@ -31157,7 +31261,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:55.389548+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:15.157236+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:35.738386+00:00"
@@ -31294,7 +31398,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:56.536265+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:16.313984+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:41.673716+00:00"
@@ -31320,7 +31424,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:57:57.927099+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:17.543069+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:42.823238+00:00"
@@ -31436,7 +31540,7 @@
       ],
       "title_origin": "url",
       "metadata_pending": true,
-      "metadataCheckedAt": "2026-11-28T07:57:59.642059+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:18.967386+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:47.548693+00:00"
@@ -31462,7 +31566,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:01.160046+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:20.364620+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:48.680720+00:00"
@@ -31568,7 +31672,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:02.426823+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:21.750643+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T06:08:52.208463+00:00"
@@ -31788,7 +31892,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:04.146067+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:23.350888+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T13:12:11.655384+00:00"
@@ -31921,7 +32025,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:05.526062+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:24.531367+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T13:12:16.276857+00:00"
@@ -32010,7 +32114,7 @@
       "title": "Star Odyssey",
       "alternative": "",
       "author": "Along With The Wind, 随散飘风",
-      "chapters": 10,
+      "chapters": 1,
       "status": "Ongoing",
       "genres": [
         "Action",
@@ -32317,7 +32421,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:07.965682+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:27.050120+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:00:54.631125+00:00"
@@ -32343,7 +32447,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:09.633527+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:28.406543+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:00:55.895112+00:00"
@@ -32376,7 +32480,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-11-28T07:58:11.801110+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:30.300175+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:00:57.110352+00:00"
@@ -32565,7 +32669,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:13.147400+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:31.701455+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:01:06.134042+00:00"
@@ -32637,7 +32741,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:14.654329+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:33.161822+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:01:08.549651+00:00"
@@ -32694,7 +32798,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:15.914048+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:34.394001+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:01:11.044586+00:00"
@@ -32720,7 +32824,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:17.201184+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:35.732405+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-07T22:01:12.256763+00:00"
@@ -32909,7 +33013,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:18.437255+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:37.080248+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:23.162965+00:00"
@@ -32966,7 +33070,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:20.073651+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:38.962184+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:25.623911+00:00"
@@ -32997,7 +33101,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:21.700865+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:40.470710+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:26.782106+00:00"
@@ -33054,7 +33158,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:22.955922+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:41.720750+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:29.161331+00:00"
@@ -33106,7 +33210,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:24.295871+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:43.201946+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:31.534611+00:00"
@@ -33194,7 +33298,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:25.496835+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:44.421618+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:35.132380+00:00"
@@ -33220,7 +33324,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:26.880532+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:45.792061+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:36.294563+00:00"
@@ -33246,7 +33350,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:28.344373+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:47.235125+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:37.459329+00:00"
@@ -33355,7 +33459,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:29.678806+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:48.543524+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T06:12:42.327527+00:00"
@@ -33443,7 +33547,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:30.811923+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:49.836631+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T13:35:35.529744+00:00"
@@ -33552,7 +33656,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:32.427139+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:51.581781+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T13:35:40.460311+00:00"
@@ -33578,7 +33682,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:35.673223+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:53.797523+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T13:35:41.644880+00:00"
@@ -33698,7 +33802,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:37.237396+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:55.133927+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T13:35:46.616216+00:00"
@@ -33729,7 +33833,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-11-28T07:58:38.701671+00:00",
+      "metadataCheckedAt": "2026-12-02T02:41:56.624673+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-08T13:35:47.813589+00:00"
@@ -35787,7 +35891,7 @@
       "title": "The Dao of Reincarnation: Ascending Through a Hundred Lives",
       "alternative": "",
       "author": "",
-      "chapters": 641,
+      "chapters": 666,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/the-dao-of-reincarnation-ascending-through-a-hundred-lives-59f4c7f14ce98b0482f197231725d9e2.jpg",
@@ -35917,7 +36021,7 @@
       "title": "THE DEADLY MARTIAL ARTS OF ONLINE GAMES",
       "alternative": "",
       "author": "",
-      "chapters": 1,
+      "chapters": 487,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/the-deadly-martial-arts-of-online-games-cb71070c985207d8a3e45d4e59aee536.jpg",
@@ -38989,7 +39093,7 @@
       "title": "The Modern Martial Immortal",
       "alternative": "",
       "author": "Windrider Swordmaster",
-      "chapters": 588,
+      "chapters": 590,
       "status": "Completed",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/tmmi.webp?v=ce08b65b24632c1d93b3a9a6e98e93d5cfb1615d",
@@ -40352,7 +40456,7 @@
       "title": "The Sorcerer's Handbook",
       "alternative": "",
       "author": "Listening Day (听日)",
-      "chapters": 642,
+      "chapters": 644,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/tsh.webp?v=efe662ce52ed9ef3d166effc41efc211c0a4a264",
@@ -45271,7 +45375,7 @@
       "title": "You Drove Me Out with Your Hypocrisy and now Crying When I Come to Take It All?",
       "alternative": "",
       "author": "",
-      "chapters": 311,
+      "chapters": 315,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/you-drove-me-out-with-your-hypocrisy-and-now-crying-when-i-come-to-take-it-all-4d4332e98b027f1fcc9112d0c8ea6149.jpg",
@@ -45297,7 +45401,7 @@
       "title": "You Stole My S-Rank Talent? Afraid Now That I’ve Become a War God?",
       "alternative": "",
       "author": "",
-      "chapters": 280,
+      "chapters": 284,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/you-stole-my-s-rank-talent-afraid-now-that-ive-become-a-war-god-61e6d0a16d202535c4782363cb4df54b.jpg",
