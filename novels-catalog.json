@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:59:59.997786+00:00",
+  "updated_at": "2026-12-27T05:56:18.926557+00:00",
   "items": [
     {
       "source": "NovelFull.net",
@@ -1254,7 +1254,7 @@
       "title": "Abyssal Night",
       "alternative": "",
       "author": "Chen Dong (辰东)",
-      "chapters": 119,
+      "chapters": 120,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/an.webp?v=78a51892668b343146ecedccaf5388117aa64acd",
@@ -1808,7 +1808,7 @@
       "title": "After the Breakup I Took It Easy and Became Invincible",
       "alternative": "",
       "author": "",
-      "chapters": 360,
+      "chapters": 362,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/after-the-breakup-i-took-it-easy-and-became-invincible-6191bcadb9b7c27090cf3cfeeec3edfb.jpg",
@@ -2161,6 +2161,32 @@
       "linkCheck": {
         "status": "ok",
         "at": "2026-11-20T20:34:45.444686+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Alchemy Master",
+      "alternative": "",
+      "author": "",
+      "chapters": 3956,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/alchemy-master-3d574c2c4eec09e8122217815a64e2bb.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/alchemy-master.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/alchemy-master.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:55:53.869373+00:00"
       }
     },
     {
@@ -4196,7 +4222,7 @@
       "title": "Beyond the Zenith",
       "alternative": "",
       "author": "Human Arsenal (人间武库)",
-      "chapters": 286,
+      "chapters": 288,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/bz.webp?v=452c35caf08768f7cf1a76c376074909a5506e5e",
@@ -4511,7 +4537,7 @@
       "title": "Blood Silver Emperor - Douluo Dalu Fanfic",
       "alternative": "",
       "author": "",
-      "chapters": 515,
+      "chapters": 519,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/blood-silver-emperor-douluo-dalu-fanfic-0dafe3a1de48ee89278029ae222200d6.jpg",
@@ -4804,7 +4830,7 @@
       "title": "BTTH: The Ultimate Cheat King",
       "alternative": "",
       "author": "",
-      "chapters": 662,
+      "chapters": 1315,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/btth-the-ultimate-cheat-king-560a847ac205d3895e40fd703db1feda.jpg",
@@ -5426,6 +5452,44 @@
       }
     },
     {
+      "source": "",
+      "title": "Close Combat Mage",
+      "alternative": "",
+      "author": "Yun Tian Kong, 云天空",
+      "chapters": 458,
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Martial Arts",
+        "Mature",
+        "Romance",
+        "School Life",
+        "Xuanhuan"
+      ],
+      "cover": "",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.com/close-combat-mage.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.com",
+          "url": "https://novelfull.com/close-combat-mage.html",
+          "lang": "EN"
+        }
+      ],
+      "metadataCheckedAt": "2026-12-27T05:53:35.655120+00:00",
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:55:55.179840+00:00"
+      }
+    },
+    {
       "title": "Coiling Dragon",
       "author": "I Eat Tomatoes",
       "chapters": null,
@@ -5825,7 +5889,7 @@
       "title": "Crossing the Timeline: Is It Reasonable for Me, the God of Wealth, To Be Short on Money?",
       "alternative": "",
       "author": "",
-      "chapters": 662,
+      "chapters": 668,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/crossing-the-timeline-is-it-reasonable-for-me-the-god-of-wealth-to-be-short-on-money-b096acf3b6f00f73cae559c678ebfe6e.jpg",
@@ -7295,10 +7359,21 @@
       "source": "NovelFull.net",
       "title": "DIVINE THRONE OF PRIMORDIAL BLOOD",
       "alternative": "Hara chi Kanza, Primordial Blood Throne, DTPB",
-      "author": "",
+      "author": "Zero Destiny, 缘分0",
       "chapters": 7,
       "status": "Completed",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Martial Arts",
+        "Mature",
+        "Psychological",
+        "School Life",
+        "Xuanhuan"
+      ],
       "cover": "https://novelfull.net/uploads/thumbs/divine-throne-of-primordial-bloo-895c69245d-2239c49aee6b961904acf173b7e4602a.jpeg",
       "synopsis": "Su Chen lost his sight in an unfortunate, unanticipated encounter. He was unwilling to give up despite suffering one of the most tragic fates possible in the human realm and fought on. Su Chen wants to use his own efforts to create a completely new destiny, both for himself and for mankind! Source: Wuxiaworld",
       "year": "2016",
@@ -7558,7 +7633,7 @@
       "title": "Douluo 2: Transmigrating to the Past, Qian Renxue Begs to be Carried",
       "alternative": "",
       "author": "",
-      "chapters": 979,
+      "chapters": 981,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-2-transmigrating-to-the-past-qian-renxue-begs-to-be-carried-0a7cf5af1cb8c199a17d56e5658e2cc2.jpg",
@@ -7584,7 +7659,7 @@
       "title": "Douluo Co:Fire Phoenix Ice Dragon Bibi Dong Wants to Force Me to Marry",
       "alternative": "",
       "author": "",
-      "chapters": 129,
+      "chapters": 135,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-cofire-phoenix-ice-dragon-bibi-dong-wants-to-force-me-to-marry-fea09307ad95afdf8fcf5bb85b4b4eea.jpg",
@@ -7662,7 +7737,7 @@
       "title": "Douluo Continent: Qian Renxue Saw Her Future and Changed Everything",
       "alternative": "",
       "author": "",
-      "chapters": 125,
+      "chapters": 128,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-continent-qian-renxue-saw-her-future-and-changed-everything-87829cc036d195ee08c1b6ff70105eb3.jpg",
@@ -7757,7 +7832,7 @@
       "title": "Douluo Dalu: Azure Luan",
       "alternative": "",
       "author": "",
-      "chapters": 273,
+      "chapters": 23,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-azure-luan-5675b10009d584aad4fbec0478abc899.jpg",
@@ -7783,7 +7858,7 @@
       "title": "Douluo Dalu: I, Huo Yuhao, the Master of the Spirit",
       "alternative": "",
       "author": "",
-      "chapters": 401,
+      "chapters": 405,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-i-huo-yuhao-the-master-of-the-spirit-8ea3e46bc3a04fde251ba49f93b2c424.jpg",
@@ -7835,7 +7910,7 @@
       "title": "Douluo Dalu: Starting with Yuji Itadori’s Template",
       "alternative": "",
       "author": "",
-      "chapters": 125,
+      "chapters": 151,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-starting-with-yuji-itadoris-template-1a644fb04ff027d7ab6aa14875ce057e.jpg",
@@ -7861,7 +7936,7 @@
       "title": "Douluo Dalu: Stealing Tang San’s Destiny",
       "alternative": "",
       "author": "",
-      "chapters": 1301,
+      "chapters": 1315,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-dalu-stealing-tang-sans-destiny-794fb2cf307e83f90c9c036c3dfc9732.jpg",
@@ -7936,10 +8011,36 @@
     },
     {
       "source": "",
+      "title": "Douluo: Garuda Descends Upon the Mortal Realm",
+      "alternative": "",
+      "author": "",
+      "chapters": 151,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/douluo-garuda-descends-upon-the-mortal-realm-61830b473d9796bb79b40d5294029ad7.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/douluo-garuda-descends-upon-the-mortal-realm.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/douluo-garuda-descends-upon-the-mortal-realm.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:55:56.430441+00:00"
+      }
+    },
+    {
+      "source": "",
       "title": "Douluo: Huo Yuhao’s Quantum Dimensional Reduction Strategy",
       "alternative": "",
       "author": "",
-      "chapters": 116,
+      "chapters": 151,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/douluo-huo-yuhaos-quantum-dimensional-reduction-strategy-a7291125138c07c3cd9d8459b943b85d.jpg",
@@ -8150,7 +8251,7 @@
       "chapters": 3956,
       "status": "",
       "genres": [],
-      "cover": "https://novelfull.net/uploads/thumbs/dragon-god-supreme-70a015f78c1759abcd35d9f58ca0f517.jpg",
+      "cover": "https://novelfull.net/uploads/thumbs/dragon-god-supreme-51cdedeb87b038c35965370edfd3ca6d.jpg",
       "synopsis": "",
       "year": "",
       "rating": null,
@@ -9026,7 +9127,7 @@
       "title": "Endless Winter: My Camp Upgrades Infinitely",
       "alternative": "",
       "author": "",
-      "chapters": 9,
+      "chapters": 2,
       "status": "",
       "genres": [
         "Action",
@@ -14211,7 +14312,7 @@
       "title": "I am a Late Bloomer in the Immortal World",
       "alternative": "",
       "author": "",
-      "chapters": 536,
+      "chapters": 548,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/i-am-a-late-bloomer-in-the-immortal-world-f49b93d5555fb5d77a3a47a80680acbe.jpg",
@@ -16465,7 +16566,7 @@
       "title": "I Swear I'm Not a Demon Masquerading as a Human",
       "alternative": "",
       "author": "Pitiful Xixi (可怜的夕夕)",
-      "chapters": 356,
+      "chapters": 358,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/snd.webp?v=ff73b4e8c946650f3e170f9c820c3cea35e2cded",
@@ -18537,7 +18638,7 @@
       "title": "Joining the Sect, I Raised Geniuses Through Dual Cultivation",
       "alternative": "",
       "author": "",
-      "chapters": 129,
+      "chapters": 131,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/joining-the-sect-i-raised-geniuses-through-dual-cultivation-2301654c704fe0e0d98fe3c37297588d.jpg",
@@ -21076,10 +21177,20 @@
       "source": "NovelFull.net",
       "title": "MARTIAL ARTS MASTER",
       "alternative": "",
-      "author": "",
+      "author": "Cuttlefish That Loves Diving, 爱潜水的乌贼",
       "chapters": 1,
-      "status": "",
-      "genres": [],
+      "status": "Completed",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Martial Arts",
+        "Romance",
+        "School Life",
+        "Slice of Life",
+        "Sports",
+        "Xuanhuan"
+      ],
       "cover": "https://novelfull.net/uploads/thumbs/martial-arts-master-4d01c1f1a4-2239c49aee6b961904acf173b7e4602a.jpg",
       "synopsis": "",
       "year": "",
@@ -21090,6 +21201,11 @@
         {
           "site": "NovelFull.net",
           "url": "https://novelfull.net/martial-arts-master.html",
+          "lang": "EN"
+        },
+        {
+          "site": "NovelFull.com",
+          "url": "https://novelfull.com/martial-arts-master.html",
           "lang": "EN"
         }
       ],
@@ -21337,7 +21453,7 @@
     {
       "title": "Martial Peak",
       "author": "Momo, 莫默",
-      "chapters": 2455,
+      "chapters": 2468,
       "status": "Ongoing",
       "genres": [
         "Action",
@@ -21613,7 +21729,7 @@
       "title": "Master of Fangcun",
       "alternative": "",
       "author": "",
-      "chapters": 2867,
+      "chapters": 295,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/master-of-fangcun-7a63b4980d86a0f197405ba74e6718f7.jpg",
@@ -21865,7 +21981,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-12-24T23:05:07.665005+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:28.214498+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-08T18:38:22.942028+00:00"
@@ -24336,7 +24452,7 @@
       "title": "My Superpower Is Piloting Magical Girl Corpses?",
       "alternative": "",
       "author": "",
-      "chapters": 970,
+      "chapters": 393,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/my-superpower-is-piloting-magical-girl-corpses-9f754895d38e162b84e970c2793dc536.jpg",
@@ -25193,7 +25309,7 @@
       "title": "New Ability Every Ten Days: Becoming a Vampire Made Me Too OP",
       "alternative": "",
       "author": "Three Lifetimes of Dao",
-      "chapters": 384,
+      "chapters": 386,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/naetd.webp?v=e440d24e791bff4ea9576aed3e6d53cf8845f0e5",
@@ -25868,7 +25984,7 @@
       "title": "On the Path to the Great Dao",
       "alternative": "",
       "author": "",
-      "chapters": 268,
+      "chapters": 274,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/on-the-path-to-the-great-dao-bac84bfebcea6b827a494a922ad89b94.jpg",
@@ -27962,7 +28078,7 @@
       "title": "Protect Our Clan Leader",
       "alternative": "",
       "author": "",
-      "chapters": 2,
+      "chapters": 4,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/protect-our-clan-leader-2cd17d229f-4492ab3b036abfa54949d4df1c2e8e12.jpg",
@@ -28538,7 +28654,7 @@
       "title": "Realm Walker",
       "alternative": "",
       "author": "Paperboy Young Master (卖报小郎君)",
-      "chapters": 364,
+      "chapters": 366,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/rw.webp?v=4186b7e66bb56d5422ea69b483670e8a4f9bf398",
@@ -30465,7 +30581,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:25.316116+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:36.885873+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T05:34:40.544272+00:00"
@@ -30496,7 +30612,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:26.516280+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:38.475474+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T05:34:41.766844+00:00"
@@ -30604,7 +30720,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:28.541833+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:40.488845+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T12:56:39.952754+00:00"
@@ -30730,7 +30846,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:30.506312+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:42.376211+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T12:56:43.595224+00:00"
@@ -30741,7 +30857,7 @@
       "title": "Rise from a Low-class Family to Martial Artist",
       "alternative": "",
       "author": "Nine Lights and Kindness",
-      "chapters": 2,
+      "chapters": 3,
       "status": "Ongoing",
       "genres": [
         "Eastern",
@@ -30818,7 +30934,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:32.705909+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:43.779298+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T12:56:47.278084+00:00"
@@ -30875,7 +30991,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:34.386520+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:45.188949+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T12:56:49.747963+00:00"
@@ -31201,7 +31317,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:35.865904+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:46.699288+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:08:47.541754+00:00"
@@ -31338,7 +31454,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:37.149223+00:00",
+      "metadataCheckedAt": "2026-12-27T05:53:55.732307+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:08:52.396418+00:00"
@@ -31369,7 +31485,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:38.435187+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:00.155716+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:08:53.555102+00:00"
@@ -31443,7 +31559,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:39.647890+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:01.341569+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:08:55.864026+00:00"
@@ -31572,7 +31688,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:41.210030+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:02.887473+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:00.859238+00:00"
@@ -31598,7 +31714,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:42.465976+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:04.470093+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:02.030235+00:00"
@@ -31624,7 +31740,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:45.232785+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:06.730606+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:03.198009+00:00"
@@ -31650,7 +31766,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:46.865463+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:08.316550+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:04.415553+00:00"
@@ -31709,7 +31825,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:48.690708+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:09.917701+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:06.928579+00:00"
@@ -31818,7 +31934,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:49.866836+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:11.102592+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-18T22:09:10.622495+00:00"
@@ -31887,7 +32003,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:52.526879+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:13.636607+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:12.275614+00:00"
@@ -31944,7 +32060,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:53.883258+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:14.934537+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:14.703702+00:00"
@@ -31996,7 +32112,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:55.202258+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:16.306412+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:17.156719+00:00"
@@ -32133,7 +32249,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:56.375706+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:17.467187+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:23.375660+00:00"
@@ -32159,7 +32275,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:04:57.752835+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:18.824958+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:24.511966+00:00"
@@ -32275,7 +32391,7 @@
       ],
       "title_origin": "url",
       "metadata_pending": true,
-      "metadataCheckedAt": "2026-12-24T23:04:59.880974+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:20.996577+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:29.275968+00:00"
@@ -32301,7 +32417,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:01.632027+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:22.725705+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:30.407423+00:00"
@@ -32345,6 +32461,32 @@
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:31.556618+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Soul Land: Becoming The Food God In This Cultivation World",
+      "alternative": "",
+      "author": "",
+      "chapters": 3956,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/soul-land-becoming-the-food-god-in-this-cultivation-world-1594569d1cdb591a29e07410551aa90d.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/soul-land-becoming-the-food-god-in-this-cultivation-world.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/soul-land-becoming-the-food-god-in-this-cultivation-world.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:55:57.668282+00:00"
       }
     },
     {
@@ -32407,7 +32549,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:02.926277+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:24.006423+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T05:23:34.044472+00:00"
@@ -32627,7 +32769,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:04.660253+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:25.707762+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T12:19:30.890799+00:00"
@@ -32760,7 +32902,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:06.310564+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:26.977457+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T12:19:35.654613+00:00"
@@ -32849,7 +32991,7 @@
       "title": "Star Odyssey",
       "alternative": "",
       "author": "Along With The Wind, 随散飘风",
-      "chapters": 10,
+      "chapters": 1,
       "status": "Ongoing",
       "genres": [
         "Action",
@@ -33004,6 +33146,32 @@
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T12:19:44.264524+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Starting as the Shenlan Clan Patriarch, I Build a Forbidden Immortal Clan",
+      "alternative": "",
+      "author": "",
+      "chapters": 5072,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/starting-as-the-shenlan-clan-patriarch-i-build-a-forbidden-immortal-clan-4a8d965fbf122910619fdb6dfe5a6e8a.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/starting-as-the-shenlan-clan-patriarch-i-build-a-forbidden-immortal-clan.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/starting-as-the-shenlan-clan-patriarch-i-build-a-forbidden-immortal-clan.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:55:58.892749+00:00"
       }
     },
     {
@@ -33182,7 +33350,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:08.970946+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:29.499723+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:01.249491+00:00"
@@ -33208,7 +33376,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:10.726492+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:31.047734+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:02.497527+00:00"
@@ -33241,7 +33409,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-12-24T23:05:13.602376+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:33.351250+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:03.703595+00:00"
@@ -33456,7 +33624,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:15.168178+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:34.717529+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:12.848113+00:00"
@@ -33528,7 +33696,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:16.732780+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:36.154904+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:15.283445+00:00"
@@ -33585,7 +33753,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:18.050078+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:37.481854+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:17.849165+00:00"
@@ -33611,7 +33779,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:19.555929+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:38.817003+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T17:16:19.067637+00:00"
@@ -33826,7 +33994,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:20.846813+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:40.135072+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:21.079990+00:00"
@@ -33883,7 +34051,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-24T23:05:22.659041+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:41.862006+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:23.522835+00:00"
@@ -33914,7 +34082,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:07.556232+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:43.519521+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:24.663488+00:00"
@@ -33971,10 +34139,36 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:08.859331+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:44.832888+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:26.979806+00:00"
+      }
+    },
+    {
+      "source": "",
+      "title": "Super Brush God System",
+      "alternative": "",
+      "author": "",
+      "chapters": 3956,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/super-brush-god-system-fe87d335279e4bc6abf4a156a32107c8.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/super-brush-god-system.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/super-brush-god-system.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:56:00.139542+00:00"
       }
     },
     {
@@ -34023,7 +34217,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:10.308303+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:46.238330+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:29.400185+00:00"
@@ -34111,7 +34305,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:11.579414+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:47.460528+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:32.913348+00:00"
@@ -34137,7 +34331,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:13.198679+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:49.054519+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:34.050088+00:00"
@@ -34163,7 +34357,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:14.735568+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:50.459174+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:35.193728+00:00"
@@ -34272,7 +34466,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:16.103874+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:51.896742+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-19T21:28:40.010451+00:00"
@@ -34360,7 +34554,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:17.271289+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:53.081255+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:35.907041+00:00"
@@ -34469,7 +34663,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:18.929084+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:54.761699+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:41.009642+00:00"
@@ -34495,7 +34689,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:22.409859+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:58.229589+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:42.158485+00:00"
@@ -34641,7 +34835,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:24.097364+00:00",
+      "metadataCheckedAt": "2026-12-27T05:54:59.750639+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:47.139655+00:00"
@@ -34672,7 +34866,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:25.599636+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:01.560978+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:48.268252+00:00"
@@ -34724,7 +34918,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:26.908056+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:02.975273+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:50.885341+00:00"
@@ -34776,7 +34970,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:28.118832+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:04.195961+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:53.273235+00:00"
@@ -34802,7 +34996,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:29.398662+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:05.519049+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T05:11:54.410788+00:00"
@@ -34997,7 +35191,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:30.939485+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:07.169530+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T12:27:53.772252+00:00"
@@ -35054,7 +35248,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:32.169571+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:08.408553+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T12:27:54.918407+00:00"
@@ -35080,7 +35274,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:34.064376+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:10.244587+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T12:27:56.066871+00:00"
@@ -35432,7 +35626,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:35.400486+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:11.590766+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T12:28:09.401802+00:00"
@@ -35697,7 +35891,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:36.910716+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:13.183275+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T21:46:43.603030+00:00"
@@ -35775,7 +35969,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:38.576282+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:14.827011+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T21:46:47.319931+00:00"
@@ -35812,7 +36006,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:39.936096+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:16.079816+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T21:46:48.505867+00:00"
@@ -35869,7 +36063,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:41.336868+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:17.515736+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T21:46:51.038407+00:00"
@@ -35949,7 +36143,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:42.619908+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:18.981869+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-20T21:46:54.687248+00:00"
@@ -36203,7 +36397,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:43.888234+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:20.267431+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:03.626206+00:00"
@@ -36270,7 +36464,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:45.054125+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:21.747264+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:08.053415+00:00"
@@ -36296,7 +36490,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:47.523233+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:23.880939+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:09.261272+00:00"
@@ -36322,7 +36516,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:49.101724+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:25.429079+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:10.490017+00:00"
@@ -36362,7 +36556,7 @@
       "chapters": 3956,
       "status": "",
       "genres": [],
-      "cover": "https://novelfull.net/uploads/thumbs/the-capitals-dragon-doctor-50ae84b5d26e035c15146ad366beef7f.jpg",
+      "cover": "https://novelfull.net/uploads/thumbs/the-capitals-dragon-doctor-43ed8a5957d21ff091a4b07539de7986.jpg",
       "synopsis": "",
       "year": "",
       "rating": null,
@@ -36431,7 +36625,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:50.751752+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:26.819289+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:14.350670+00:00"
@@ -36457,7 +36651,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:52.999273+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:28.575120+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:15.544486+00:00"
@@ -36523,7 +36717,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:54.552724+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:30.167154+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:17.915934+00:00"
@@ -36582,7 +36776,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-12-25T06:08:56.389283+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:31.960140+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T05:51:20.402902+00:00"
@@ -36686,7 +36880,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:08:57.585319+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:33.154584+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:13.100882+00:00"
@@ -36719,7 +36913,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-12-25T06:08:59.731285+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:35.349221+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:14.292551+00:00"
@@ -36823,7 +37017,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:01.002931+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:36.669634+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:19.535940+00:00"
@@ -36875,7 +37069,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:02.884248+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:38.546543+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:21.887982+00:00"
@@ -37021,7 +37215,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:08.115374+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:42.824231+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:28.117278+00:00"
@@ -37122,7 +37316,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:10.015163+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:44.826434+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-21T15:34:31.723524+00:00"
@@ -37250,7 +37444,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:11.214606+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:46.107328+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-22T00:45:46.630944+00:00"
@@ -37302,7 +37496,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:13.075421+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:48.073021+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-22T00:45:49.214062+00:00"
@@ -37359,7 +37553,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:14.304698+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:49.257710+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-22T00:45:51.681728+00:00"
@@ -37391,7 +37585,7 @@
           "lang": "EN"
         }
       ],
-      "metadataCheckedAt": "2026-12-25T06:09:15.637094+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:50.622386+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-22T00:45:52.850325+00:00"
@@ -37448,7 +37642,7 @@
         }
       ],
       "language": "EN",
-      "metadataCheckedAt": "2026-12-25T06:09:19.559820+00:00",
+      "metadataCheckedAt": "2026-12-27T05:55:53.868675+00:00",
       "linkCheck": {
         "status": "ok",
         "at": "2026-12-22T00:45:55.351103+00:00"
@@ -38966,7 +39160,7 @@
       "title": "The Invincible Bodyguard Starting by Escorting the Doomsday Imperial Princess",
       "alternative": "",
       "author": "",
-      "chapters": 269,
+      "chapters": 270,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/the-invincible-bodyguard-starting-by-escorting-the-doomsday-imperial-princess-68ca9657649faf58ba2769c546eddaab.jpg",
@@ -40436,7 +40630,7 @@
       "title": "The Path of Domination Beginning with the Baron’s Second Son",
       "alternative": "",
       "author": "",
-      "chapters": 98,
+      "chapters": 100,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/the-path-of-domination-beginning-with-the-barons-second-son-1fbdf8ed481eeb80b055531531a79e23.jpg",
@@ -41477,7 +41671,7 @@
       "title": "The Sorcerer's Handbook",
       "alternative": "",
       "author": "Listening Day (听日)",
-      "chapters": 692,
+      "chapters": 694,
       "status": "Ongoing",
       "genres": [],
       "cover": "https://cdn.wuxiaworld.com/images/covers/tsh.webp?v=6d23ccaefcb59c27e0c003024bde3d31609d24aa",
@@ -43524,11 +43718,37 @@
       }
     },
     {
+      "source": "",
+      "title": "Tower Of Luck",
+      "alternative": "",
+      "author": "",
+      "chapters": 124,
+      "status": "",
+      "genres": [],
+      "cover": "https://novelfull.net/uploads/thumbs/tower-of-luck-6d70e7f6a8e687aaf942c501596be237.jpg",
+      "synopsis": "",
+      "year": "",
+      "rating": null,
+      "url": "https://novelfull.net/tower-of-luck.html",
+      "language": "EN",
+      "sources": [
+        {
+          "site": "NovelFull.net",
+          "url": "https://novelfull.net/tower-of-luck.html",
+          "lang": "EN"
+        }
+      ],
+      "linkCheck": {
+        "status": "ok",
+        "at": "2026-12-27T05:56:01.365705+00:00"
+      }
+    },
+    {
       "source": "NovelFull.net",
       "title": "TRAFFORD’S TRADING CLUB",
       "alternative": "",
       "author": "",
-      "chapters": 361,
+      "chapters": 1,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/traffords-trading-club-a3c901f86e-ffc181be7e6e0093b9d2e3b86596f4a6.jpg",
@@ -45908,10 +46128,22 @@
       "source": "NovelFull.net",
       "title": "WORLD DEFYING DAN GOD",
       "alternative": "WDDG, Prideful Medicine God",
-      "author": "",
+      "author": "Ji Xiao Zei, Solitary Little Thief",
       "chapters": 3820,
       "status": "Ongoing",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Martial Arts",
+        "Mature",
+        "Romance",
+        "Xuanhuan"
+      ],
       "cover": "https://novelfull.net/uploads/thumbs/world-defying-dan-god-870564b78d-2239c49aee6b961904acf173b7e4602a.jpg",
       "synopsis": "Young Chen Xiang had a fateful encounter with a goddess &amp; demoness and received their peerless heritage, divine pulses, ultimate martial arts, and transcendent alchemy techniques, which gave him an easy ride in his journey of cultivation. When hungry, he refines some spirit pills to eat as snack, when lonely he flirts with the goddesses, when bored he teases those martial artists who came to beg for spirit pills, when tired he let his beautiful wives massage him. (Source: MU)",
       "year": "2012",
@@ -45922,6 +46154,11 @@
         {
           "site": "NovelFull.net",
           "url": "https://novelfull.net/world-defying-dan-god.html",
+          "lang": "EN"
+        },
+        {
+          "site": "NovelFull.com",
+          "url": "https://novelfull.com/world-defying-dan-god.html",
           "lang": "EN"
         }
       ],
@@ -46178,7 +46415,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:19.096173+00:00"
+        "at": "2026-12-27T05:56:02.610116+00:00"
       }
     },
     {
@@ -46227,7 +46464,7 @@
       "metadata_url": "https://kitsu.io/manga/wu-dong-qian-kun-ln",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:20.220722+00:00"
+        "at": "2026-12-27T05:56:03.803311+00:00"
       }
     },
     {
@@ -46253,7 +46490,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:21.455027+00:00"
+        "at": "2026-12-27T05:56:05.038973+00:00"
       }
     },
     {
@@ -46279,7 +46516,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:22.701770+00:00"
+        "at": "2026-12-27T05:56:06.291388+00:00"
       }
     },
     {
@@ -46305,7 +46542,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:23.983750+00:00"
+        "at": "2026-12-27T05:56:07.640400+00:00"
       }
     },
     {
@@ -46331,7 +46568,7 @@
       "metadataCheckedAt": "2026-12-25T23:03:53.634917+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:25.169143+00:00"
+        "at": "2026-12-27T05:56:08.914057+00:00"
       }
     },
     {
@@ -46362,7 +46599,7 @@
       "metadataCheckedAt": "2026-12-25T23:03:55.038216+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:26.307939+00:00"
+        "at": "2026-12-27T05:56:10.106061+00:00"
       }
     },
     {
@@ -46388,7 +46625,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:27.446774+00:00"
+        "at": "2026-12-27T05:56:11.305223+00:00"
       }
     },
     {
@@ -46425,7 +46662,7 @@
       "metadataCheckedAt": "2026-10-23T11:48:41.437692+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:28.700081+00:00"
+        "at": "2026-12-27T05:56:12.560326+00:00"
       }
     },
     {
@@ -46466,7 +46703,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:29.829066+00:00"
+        "at": "2026-12-27T05:56:13.763427+00:00"
       }
     },
     {
@@ -46474,7 +46711,7 @@
       "title": "You Drove Me Out with Your Hypocrisy and now Crying When I Come to Take It All?",
       "alternative": "",
       "author": "",
-      "chapters": 336,
+      "chapters": 337,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/you-drove-me-out-with-your-hypocrisy-and-now-crying-when-i-come-to-take-it-all-4d4332e98b027f1fcc9112d0c8ea6149.jpg",
@@ -46492,7 +46729,7 @@
       ],
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:31.227778+00:00"
+        "at": "2026-12-27T05:56:15.075988+00:00"
       }
     },
     {
@@ -46500,7 +46737,7 @@
       "title": "You Stole My S-Rank Talent? Afraid Now That I’ve Become a War God?",
       "alternative": "",
       "author": "",
-      "chapters": 305,
+      "chapters": 306,
       "status": "",
       "genres": [],
       "cover": "https://novelfull.net/uploads/thumbs/you-stole-my-s-rank-talent-afraid-now-that-ive-become-a-war-god-61e6d0a16d202535c4782363cb4df54b.jpg",
@@ -46549,7 +46786,7 @@
       "metadataCheckedAt": "2026-12-25T23:03:56.790445+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:32.470021+00:00"
+        "at": "2026-12-27T05:56:16.307259+00:00"
       }
     },
     {
@@ -46580,7 +46817,7 @@
       "metadataCheckedAt": "2026-12-25T23:03:58.118347+00:00",
       "linkCheck": {
         "status": "ok",
-        "at": "2026-11-17T08:05:33.602617+00:00"
+        "at": "2026-12-27T05:56:17.733626+00:00"
       }
     },
     {
@@ -46791,12 +47028,16 @@
     },
     {
       "title": "Zero To Hero In The Martial Arts Library",
-      "title_origin": "url",
-      "metadata_pending": true,
-      "author": "",
-      "chapters": null,
-      "status": "",
-      "genres": [],
+      "author": "Flammable Wood",
+      "chapters": 1,
+      "status": "Completed",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Xuanhuan"
+      ],
       "cover": "",
       "synopsis": "",
       "url": "https://novelfull.com/zero-to-hero-in-the-martial-arts-library.html",
